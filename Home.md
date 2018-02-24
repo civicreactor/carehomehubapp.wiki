@@ -1,4 +1,5 @@
 Welcome to the carehomehubapp wiki!
 
 
-	![Commiters](https://img.shields.io/github/contributors/civicreactor/carehomehubapp.svg)
+	
+![](https://img.shields.io/docker/automated/jrottenberg/ffmpeg.svg)
